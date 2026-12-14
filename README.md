@@ -31,11 +31,12 @@ Currently working as a **Data Scientist at The Skill Union**, while continuing t
 
 ## Featured Projects
 
-### 1. House Price Prediction
-A machine learning project that predicts house prices using regression techniques, with a Flask web application for interacting with the trained model.
+### 1. Bike Rental Demand Prediction
+A Multiple Linear Regression project that forecasts daily bike rental demand using calendar, weather, and rider-related input features. The model is served through a Flask web application.
 
-- **Technologies:** Python, Pandas, Scikit-learn, Flask, HTML, CSS
+- **Technologies:** Python, Pandas, NumPy, Scikit-learn, Flask, HTML, CSS, JavaScript
 - **Repository:** [project_MLR](https://github.com/reddy575-alt/project_MLR)
+- **Live Demo:** [Bike Rental Forecast](https://project-mlr.onrender.com/)
 
 ### 2. Customer Retention / Credit Risk Machine Learning
 Machine learning practice projects focused on preparing tabular datasets, training classification models, and evaluating model performance.
