@@ -58,13 +58,6 @@ Small projects built to practise programming fundamentals and problem-solving.
 
 ---
 
-## Currently Learning
-
-- SQL and database querying
-- Generative AI application development
-- RAG pipelines and vector search
-- Building reliable Python and ML applications
-
 ## Connect
 
 - **GitHub:** [@reddy575-alt](https://github.com/reddy575-alt)
