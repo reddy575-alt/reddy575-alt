@@ -32,14 +32,14 @@ I’m a Computer Science graduate (B.Tech, 2026) interested in building practica
 ### 1. Bike Rental Demand Prediction
 A Multiple Linear Regression project that forecasts daily bike rental demand using calendar, weather, and rider-related input features. The model is served through a Flask web application.
 
-- **Technologies:** Python, Pandas, NumPy, Scikit-learn, Flask, HTML, CSS, JavaScript
+- **Technologies:** Python, Pandas, NumPy, Scikit-learn, Flask, HTML
 - **Repository:** [project_MLR](https://github.com/reddy575-alt/project_MLR)
 - **Live Demo:** [Bike Rental Forecast](https://project-mlr.onrender.com/)
 
 ### 2. Customer Retention / Credit Risk Machine Learning
 Machine learning practice projects focused on preparing tabular datasets, training classification models, and evaluating model performance.
 
-- **Technologies:** Python, Pandas, Scikit-learn
+- **Technologies:**Python, Pandas, NumPy, Scikit-learn, Flask, HTML
 - **Repositories:** [creditcard](https://github.com/reddy575-alt/creditcard) · [ml_mini_project](https://github.com/reddy575-alt/ml_mini_project)
 
 ### 3. Resume Builder
