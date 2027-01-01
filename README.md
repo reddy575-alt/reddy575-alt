@@ -36,7 +36,7 @@ A Multiple Linear Regression project that forecasts daily bike rental demand usi
 - **Repository:** [project_MLR](https://github.com/reddy575-alt/project_MLR)
 - **Live Demo:** [Bike Rental Forecast](https://project-mlr.onrender.com/)
 
-### 2. Customer Retention / Credit Risk Machine Learning
+### 2.Credit Risk Machine Learning
 Machine learning practice projects focused on preparing tabular datasets, training classification models, and evaluating model performance.
 
 - **Technologies:**Python, Pandas, NumPy, Scikit-learn, Flask, HTML
