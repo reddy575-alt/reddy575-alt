@@ -4,8 +4,6 @@
 
 I’m a Computer Science graduate (B.Tech, 2026) interested in building practical software and machine learning solutions. I work with Python, develop ML workflows, and enjoy taking projects from data preparation and model training through to application deployment.
 
-Currently working as a **Data Scientist at The Skill Union**, while continuing to strengthen my skills in AI/ML and Generative AI.
-
 ---
 
 ## About Me
@@ -19,13 +17,13 @@ Currently working as a **Data Scientist at The Skill Union**, while continuing t
 
 ## Technical Skills
 
-**Programming:** Python
+**Programming&Languages:** Python,SQL
 
 **Data & Machine Learning:** Pandas, NumPy, Scikit-learn, data preprocessing, feature selection, model evaluation, supervised learning
 
 **Application Development:** Flask, HTML, CSS, JavaScript fundamentals
 
-**AI / Generative AI:** LLM fundamentals, prompt engineering, embeddings, vector databases, RAG concepts, LangChain (learning and project practice)
+**AI / Generative AI:** LLM fundamentals, prompt engineering, embeddings, vector databases, RAG , LangChain
 
 **Tools:** Jupyter Notebook, Google Colab, PyCharm, VS Code
 
